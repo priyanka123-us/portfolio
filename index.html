@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kolla Priyanka — Frontend Developer</title>
+  <meta name="description" content="Frontend developer portfolio showcasing projects, skills and contact information.">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#7c3aed; --muted:#94a3b8; --text:#e6eef8;
+      --radius:14px; --fw-regular:400; --fw-bold:700;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,var(--bg),#071026); color:var(--text); -webkit-font-smoothing:antialiased;
+      line-height:1.45; padding:24px;
+    }
+    a{color:var(--accent); text-decoration:none}
+    .container{max-width:980px; margin:0 auto}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#2dd4bf);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .brand h1{font-size:18px;margin:0}
+    .brand p{margin:0;font-size:13px;color:var(--muted)}
+    nav{display:flex;gap:16px}
+    .btn-ghost{border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;font-size:14px}
+
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:22px;align-items:center;margin-bottom:30px}
+    .intro h2{margin:0 0 12px 0;font-size:28px}
+    .intro p{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn-primary{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:none;font-weight:600}
+    .profile-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent); padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .profile-card h3{margin:0 0 6px}
+    .meta{color:var(--muted);font-size:14px}
+
+    section{margin-bottom:26px}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:8px;font-weight:600;font-size:13px}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border:1px solid rgba(255,255,255,0.02)}
+    .project h4{margin:0 0 8px}
+    .project .meta{font-size:13px}
+    .project .desc{color:var(--muted);font-size:14px;margin-top:8px}
+    .project .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.02)}
+    .project-actions{display:flex;gap:10px;margin-top:14px}
+    .link-btn{padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);font-weight:600}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-small p{margin:0;color:var(--muted)}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .projects-grid{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+    }
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">KP</div>
+        <div>
+          <h1>Kolla Priyanka</h1>
+          <p class="muted">Frontend Developer — building accessible, responsive web interfaces</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects" class="btn-ghost">Projects</a>
+        <a href="#about" class="btn-ghost">About</a>
+        <a href="#contact" class="btn-ghost">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h2>Hi — I’m Kolla Priyanka.<br><span style="color:var(--accent)">Frontend developer</span> focused on clean UI & delightful user experiences.</h2>
+          <p>I build responsive, accessible web interfaces using HTML, CSS, and JavaScript. Passionate about turning complex ideas into intuitive, visually appealing designs.</p>
+          <div class="cta">
+            <a class="btn-primary" href="#projects">View projects</a>
+            <a class="btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <img src="C:\Users\K Jayaprakash Reddy\Downloads\passportphoto.jpg" alt="Kolla Priyanka" style="border-radius:50%;margin-bottom:12px;width:80px;height:80px">
+          <h3>Kolla Priyanka</h3>
+          <p class="meta">Frontend Developer — HTML • CSS • JavaScript</p>
+          <p style="margin-top:12px;color:var(--muted)">Based in Marathahalli, Bangalore. Available for freelance & full-time roles. Passionate about performance, accessibility and clean design.</p>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="link-btn" href="mailto:kpriyanka1041@gmail.com">Email</a>
+            <a class="link-btn" href="https://drive.google.com/open?id=1r7eUFKfDWPhxBp-VYGIEno4NzxxsmWO1&usp=drive_copy">Resume</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="card">
+        <h3>About</h3>
+        <p class="muted">I specialize in creating clean, responsive, and accessible frontend applications. I enjoy collaborating with designers and developers to deliver polished and user-friendly digital products.</p>
+        <div style="margin-top:14px">
+          <h4 style="margin:0 0 8px 0">Skills</h4>
+          <div class="skills">
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3 (Flexbox & Grid)</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">JavaScript (ES6+)</span>
+            <span class="skill">Accessibility (WCAG)</span>
+            <span class="skill">Cross‑browser Testing</span>
+            <span class="skill">Performance Optimization</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h3 style="margin-bottom:12px">Projects</h3>
+        <div class="projects-grid">
+          <article class="project card">
+            <h4>Donation Management System</h4>
+            <div class="meta">Role: Frontend • Team project</div>
+            <p class="desc">A web-based platform to streamline donation tracking and improve transparency. Contributed to frontend UI development and wrote clear documentation for users and technical stakeholders.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            
+          </article>
+
+          <article class="project card">
+            <h4>Fashion Recommendation System</h4>
+            <div class="meta">Role: Frontend • Research & Demo</div>
+            <p class="desc">Frontend interface for a fashion recommendation prototype. Created demo UI, compiled research reports, and documented project workflow for evaluation and presentation.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h3>Contact</h3>
+        <div class="contact-grid">
+          <div class="contact-small">
+            <p class="muted">Reach me at any time — here’s my contact info:</p>
+            <p><strong>Name:</strong> Kolla Priyanka</p>
+            <p><strong>Email:</strong> <a href="mailto:kpriyanka1041@gmail.com">kpriyanka1041@gmail.com</a></p>
+            <p><strong>Phone:</strong> +91-9182939912</p>
+            <p><strong>Location:</strong> Marathahalli, Bangalore</p>
+          </div>
+        </div>
+      </section>
+
+      <footer style="text-align:center;margin-top:18px;color:var(--muted)">
+        <small>© Kolla Priyanka — Frontend Developer</small>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
